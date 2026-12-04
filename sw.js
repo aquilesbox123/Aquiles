@@ -1,4 +1,4 @@
-const CACHE = 'aquiles-v1';
+const CACHE = 'aquiles-v4';
 const FILES = ['./', './index.html', './manifest.webmanifest', './banner.jpg', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './icon-maskable.png'];
 
 self.addEventListener('install', e => {
